@@ -1,0 +1,25 @@
+{
+  "name": "ONS OdontoTécnica",
+  "short_name": "ONS Odonto",
+  "description": "Sistema de gestão técnica para manutenção de equipamentos odontológicos",
+  "start_url": "/ONS-IO-V2/",
+  "scope": "/ONS-IO-V2/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a246a",
+  "theme_color": "#0a246a",
+  "lang": "pt-BR",
+  "icons": [
+    { "src": "/ONS-IO-V2/icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/ONS-IO-V2/icon-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/ONS-IO-V2/icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/ONS-IO-V2/icon-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "/ONS-IO-V2/icon-512x512.png", "sizes": "512x512", "type": "image/png", "form_factor": "narrow", "label": "ONS OdontoTécnica" }
+  ],
+  "shortcuts": [
+    { "name": "Nova OS", "short_name": "Nova OS", "description": "Abrir nova ordem de serviço", "url": "/ONS-IO-V2/#novaos", "icons": [{ "src": "/ONS-IO-V2/icon-192x192.png", "sizes": "192x192" }] },
+    { "name": "Clientes", "short_name": "Clientes", "description": "Gerenciar clientes", "url": "/ONS-IO-V2/#clientes", "icons": [{ "src": "/ONS-IO-V2/icon-192x192.png", "sizes": "192x192" }] }
+  ]
+}
