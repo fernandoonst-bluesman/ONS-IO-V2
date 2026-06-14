@@ -3,7 +3,8 @@
    GitHub Pages: https://fernandoonst-bluesman.github.io/ONS-IO-V2/
    ============================================================ */
 
-const CACHE_VERSION = 'ons-v4';
+
+const CACHE_NAME = "ons-io-v2-v5";
 const CACHE_STATIC  = `${CACHE_VERSION}-static`;
 const CACHE_CDN     = `${CACHE_VERSION}-cdn`;
 const BASE          = '/ONS-IO-V2';
